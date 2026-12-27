@@ -1,7 +1,13 @@
 ---
 name: ardot-sandbox-bridge
+slug: ardot-sandbox-bridge
+displayName: Ardot 沙箱桥（云端沙箱直连腾讯设计 Ardot）
+summary: 让云端沙箱会话直连腾讯设计 Ardot 的授权闭环与画布出图技能，含判错表与海报设计规范。
 description: 云端沙箱直连腾讯设计 Ardot 的授权闭环与画布出图技能。当用户说「用 Ardot 设计/出海报/出设计稿」「Ardot 连不上/授权怎么弄」「沙箱里调 Ardot」时触发。产出：可用的 ardot-remote MCP 连接（create_design/batch_edit/batch_read/capture_screenshot）与分层可编辑设计稿。含授权回调回放闭环、判错表、凭据硬边界与海报设计规范。
 version: "1.0.0"
+license: MIT
+homepage: https://github.com/openmsg88/ardot-sandbox-bridge
+tags: [ardot, design, mcp, oauth, poster, workbuddy]
 author: "琉璃宝（大管家/中央决策引擎）"
 created: "2026-12-27"
 updated: "2026-12-27"
